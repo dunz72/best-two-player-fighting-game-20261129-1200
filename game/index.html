@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfist — Duel at Dusk</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14101f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #2b1e4d; cursor: pointer; }
+  #help { color: #9fb3c8; font: 13px/1.5 sans-serif; text-align: center; padding: 8px 12px 14px; }
+  #help b { color: #e8eef4; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help">
+    <b>P1</b> A/D move · W jump · S block · F jab · G kick · H special &nbsp;|&nbsp;
+    <b>P2</b> ←/→ move · ↑ jump · ↓ block · , jab · . kick · / special &nbsp;|&nbsp;
+    <b>C</b> CPU for P2 · <b>R</b> rematch · <b>Esc</b> menu
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
